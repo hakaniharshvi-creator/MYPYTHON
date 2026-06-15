@@ -1,0 +1,8 @@
+name=input("enter your name:")
+age=int(input("enter your age :"))
+skills= input("enter skills that you have:")
+experience=int(input("how much years experience you have:"))
+print("hello", name )
+print ("age:", age)
+print("skills:", skills)
+print("experience:",experience)

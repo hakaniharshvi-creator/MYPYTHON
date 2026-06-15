@@ -1,0 +1,5 @@
+print("my name is harshvi.")
+print("i am 19 years old.")
+print("i live in mumbai.")
+print("i am an engineering student whose in second year.")
+print("i will get an intership in december 2026 in a nice company and i will be more than happy to learn. ")
